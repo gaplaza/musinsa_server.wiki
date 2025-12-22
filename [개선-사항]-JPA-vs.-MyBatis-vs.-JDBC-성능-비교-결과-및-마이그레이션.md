@@ -25,7 +25,7 @@
 ## 2. 성능 측정 결과
 
 ### 1) 테스트 환경
-<img width="326" height="316" alt="image" src="https://github.com/user-attachments/assets/0b7a1fb0-2394-4447-bcac-5222daaa3aeb" />
+<img src="https://github.com/user-attachments/assets/0b7a1fb0-2394-4447-bcac-5222daaa3aeb" width="20%">
 
 - 기존 데이터: 10,000,000건 이상
 - 대상 데이터: 50,000건
