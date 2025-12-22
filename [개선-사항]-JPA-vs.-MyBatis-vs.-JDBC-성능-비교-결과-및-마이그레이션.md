@@ -102,6 +102,9 @@ MyBatis가 JDBC보다 느린 원인은 XML 파싱 및 결과 매핑 과정에서
 - 처리 시간) 6초 → 1초 (83% 감소)
 - 목표 달성) 5초 이내 처리 완료
 - Baseline 확립) 추가 최적화(인덱스, 파티셔닝)를 위한 기준점 마련
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b917edff-b10e-4ad3-9ad5-a13da8b68f06" width="45%">
+</p>
 
 ### 다음 단계
 이 Baseline을 기반으로 DB 레벨 최적화(인덱스 설계, 파티셔닝)를 진행했습니다.
