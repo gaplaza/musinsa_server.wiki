@@ -8,6 +8,11 @@
   <img src="https://github.com/user-attachments/assets/412597e1-7d77-48f8-92a0-b48e8f054e2d" width="45%">
 </p>
 
+### 1) 테스트 환경 및 시나리오
+<p align="center">
+<img src="https://github.com/user-attachments/assets/346cfd75-5a90-496d-a533-0f5bcf4804ec" width="45%">
+</p>
+
 ## 개선 사항
 대규모 트래픽 환경을 대비한 아키텍처 및 성능 개선 작업입니다.<br>다음 개선을 거쳐 성능 측정의 기준이 되는 Baseline을 구성했습니다.
 * [1. 아키텍처 변경) RDB 기반 배치](https://github.com/gaplaza/musinsa_server/wiki/RDB-%EA%B8%B0%EB%B0%98-%EB%B0%B0%EC%B9%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EB%A1%9C-%EB%B3%80%EA%B2%BD)
