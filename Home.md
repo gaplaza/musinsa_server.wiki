@@ -4,7 +4,7 @@
 (throughput: 10,000건 이상/s) 
 
 ## Result
-### 변경 요소 및 효과
+#### 변경 요소 및 효과
 <p align="center">
   <img src="https://github.com/user-attachments/assets/412597e1-7d77-48f8-92a0-b48e8f054e2d" width="45%">
 </p>
