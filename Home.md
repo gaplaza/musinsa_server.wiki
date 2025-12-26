@@ -16,5 +16,8 @@
 
 ## 성능 최적화
 Baseline 대비 처리 시간을 목표치인 5초 이내로 개선한 과정입니다.
+* [1. SQL 튜닝](https://github.com/gaplaza/musinsa_server/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-SQL-%ED%8A%9C%EB%8B%9D)
+
+* [2. 청크 사이즈 조절](https://github.com/gaplaza/musinsa_server/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-%EC%B2%AD%ED%81%AC-%EC%82%AC%EC%9D%B4%EC%A6%88-%EC%A1%B0%EC%A0%88)
 
 ## Deep dive 🤿
