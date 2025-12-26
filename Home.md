@@ -4,11 +4,12 @@
 (throughput: 10,000건 이상/s) 
 
 ## Result
+### 1) 개선한 요소 및 효과
 <p align="center">
   <img src="https://github.com/user-attachments/assets/412597e1-7d77-48f8-92a0-b48e8f054e2d" width="45%">
 </p>
 
-### 1) 테스트 환경 및 시나리오
+### 2) 테스트 환경 및 시나리오
 <p align="center">
 <img src="https://github.com/user-attachments/assets/346cfd75-5a90-496d-a533-0f5bcf4804ec" width="45%">
 </p>
