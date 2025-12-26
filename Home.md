@@ -9,7 +9,7 @@
   <img src="https://github.com/user-attachments/assets/412597e1-7d77-48f8-92a0-b48e8f054e2d" width="45%">
 </p>
 
-#### 테스트 환경 및 시나리오
+#### 테스트 환경과 테스트 시나리오
 <p align="center">
 <img src="https://github.com/user-attachments/assets/346cfd75-5a90-496d-a533-0f5bcf4804ec" width="45%">
 </p>
