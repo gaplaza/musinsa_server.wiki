@@ -9,7 +9,12 @@
   <img src="https://github.com/user-attachments/assets/412597e1-7d77-48f8-92a0-b48e8f054e2d" width="45%">
 </p>
 
-#### 테스트 환경과 테스트 시나리오
+#### 단위 테스트 커버리지
+<p align="center">
+<img src="https://github.com/user-attachments/assets/3663c02d-ee3d-4419-ad8c-b47028f6f9ff" width="60%">
+</p>
+
+#### 부하 테스트 환경과 시나리오
 <p align="center">
 <img src="https://github.com/user-attachments/assets/346cfd75-5a90-496d-a533-0f5bcf4804ec" width="45%">
 </p>
