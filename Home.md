@@ -16,7 +16,7 @@
 
 ## 개선 사항
 대규모 트래픽 환경을 대비한 아키텍처 및 성능 개선 작업입니다.<br>다음 개선을 거쳐 성능 측정의 기준이 되는 Baseline을 구성했습니다.
-* [1. 아키텍처 변경) RDB 기반 배치](https://github.com/gaplaza/musinsa_server/wiki/RDB-%EA%B8%B0%EB%B0%98-%EB%B0%B0%EC%B9%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EB%A1%9C-%EB%B3%80%EA%B2%BD)
+* [1. 아키텍처 변경) RDB 기반 배치](https://github.com/gaplaza/musinsa_server/wiki/%5B%EA%B0%9C%EC%84%A0-%EC%82%AC%ED%95%AD%5D-RDB-%EA%B8%B0%EB%B0%98-%EB%B0%B0%EC%B9%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EB%A1%9C-%EB%B3%80%EA%B2%BD)
 
 * [2. JPA vs. MyBatis vs. JDBC 성능 비교 및 마이그레이션](https://github.com/gaplaza/musinsa_server/wiki/%5B%EA%B0%9C%EC%84%A0-%EC%82%AC%ED%95%AD%5D-JPA-vs.-MyBatis-vs.-JDBC-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90-%EA%B2%B0%EA%B3%BC-%EB%B0%8F-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
 
