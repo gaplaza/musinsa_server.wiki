@@ -1,5 +1,6 @@
 # 한 줄 요약
 프로젝트 초기에는 JPA를 사용하여 빠른 개발을 진행했으나 로그와 모니터링 도구를 통해 Batch INSERT가 전체 처리 시간의 대부분을 차지하고 있음을 확인했습니다. <br> 당시 1순위로 고려하고 있던 JDBC 뿐만 아니라, 집계 쿼리에 사용하고 있던 MyBatis까지 두 가지 기술을 추가 구현하여 비교하였습니다.
+비교) jpa.saveAll(), MyBatis Batch INSERT, JDBC Batch INSERT
 
 <br>
 <img width="753" height="242" alt="image" src="https://github.com/user-attachments/assets/237c6836-5d5e-40fa-82a2-fe85ee1abf2e" />
@@ -69,7 +70,7 @@ MyBatis 총 처리 시간: 약 3초
 JDBC 총 처리 시간: 약 1초
 ```
 
-MyBatis가 JDBC보다 느린 원인은 XML 파싱 및 결과 매핑 과정에서 발생하는 오버헤드로 추정하고 있습니다. 차이가 크지는 않았으나, 조금이라도 더 빠르고 일관성 있는 배치 처리를 위해 JDBC로 통일하였습니다.
+MyBatis가 JDBC보다 느린 원인은 XML 파싱 및 결과 매핑 과정에서 발생하는 오버헤드로 추정하고 있습니다. 차이가 크지는 않았으나, 조금이라도 더 빠르고 일관성 있는 배치 처리를 위해 JDBC batch UPDATE 뿐만 아니라 JDBC CursorItemReader를 도입하였습니다.
 
 ---
 
